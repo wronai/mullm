@@ -1,0 +1,80 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:2cd66df96548f9c3a5878598bcc6a80023a8d97dabfd88077937dde3c110e52b",
+      "effects": [
+        "read"
+      ],
+      "id": "evaluation-engine",
+      "source_id": "SERVICES",
+      "source_kind": "soa-service",
+      "source_path": "catalog/services.json",
+      "uri": "soa-service://evaluation-engine"
+    },
+    {
+      "content_sha256": "sha256:2cd66df96548f9c3a5878598bcc6a80023a8d97dabfd88077937dde3c110e52b",
+      "effects": [
+        "read"
+      ],
+      "id": "orchestrator",
+      "source_id": "SERVICES",
+      "source_kind": "soa-service",
+      "source_path": "catalog/services.json",
+      "uri": "soa-service://orchestrator"
+    },
+    {
+      "content_sha256": "sha256:2cd66df96548f9c3a5878598bcc6a80023a8d97dabfd88077937dde3c110e52b",
+      "effects": [
+        "read"
+      ],
+      "id": "projector",
+      "source_id": "SERVICES",
+      "source_kind": "soa-service",
+      "source_path": "catalog/services.json",
+      "uri": "soa-service://projector"
+    },
+    {
+      "content_sha256": "sha256:2cd66df96548f9c3a5878598bcc6a80023a8d97dabfd88077937dde3c110e52b",
+      "effects": [
+        "read"
+      ],
+      "id": "resource-registry",
+      "source_id": "SERVICES",
+      "source_kind": "soa-service",
+      "source_path": "catalog/services.json",
+      "uri": "soa-service://resource-registry"
+    },
+    {
+      "content_sha256": "sha256:2cd66df96548f9c3a5878598bcc6a80023a8d97dabfd88077937dde3c110e52b",
+      "effects": [
+        "read"
+      ],
+      "id": "shell-agent",
+      "source_id": "SERVICES",
+      "source_kind": "soa-service",
+      "source_path": "catalog/services.json",
+      "uri": "soa-service://shell-agent"
+    },
+    {
+      "content_sha256": "sha256:2cd66df96548f9c3a5878598bcc6a80023a8d97dabfd88077937dde3c110e52b",
+      "effects": [
+        "read"
+      ],
+      "id": "web",
+      "source_id": "SERVICES",
+      "source_kind": "soa-service",
+      "source_path": "catalog/services.json",
+      "uri": "soa-service://web"
+    }
+  ],
+  "entry_count": 6,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "SERVICES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "catalog/services.registry.policy",
+  "spec_sha256": "sha256:8fbc860b367130ad7d5d76b28f4cbb6819b57e0944c7a0964ee766db4a974bba",
+  "target_schema": "wellmanifest.scope/service-catalog/v1",
+  "ttl": null
+}
