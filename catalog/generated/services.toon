@@ -1,0 +1,8 @@
+# wellmanifest.registry/toon@1 projection=SERVICES_V1 schema=wellmanifest.scope/service-catalog/v1
+entries[6]{id,uri,source_kind,effects}:
+  evaluation-engine,soa-service://evaluation-engine,soa-service,read
+  orchestrator,soa-service://orchestrator,soa-service,read
+  projector,soa-service://projector,soa-service,read
+  resource-registry,soa-service://resource-registry,soa-service,read
+  shell-agent,soa-service://shell-agent,soa-service,read
+  web,soa-service://web,soa-service,read
